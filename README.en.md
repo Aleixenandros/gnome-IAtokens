@@ -4,6 +4,12 @@
 
 How much of your AI plan limits you have used, in the GNOME top bar.
 
+<p align="center">
+  <img src="screenshots/menu-dark-en.png" width="260" alt="Menu with the limits of each plan, dark theme">
+  <img src="screenshots/menu-light-en.png" width="260" alt="The same menu with the light theme">
+  <img src="screenshots/prefs-en.png" width="300" alt="Preferences window">
+</p>
+
 - **Claude Code, Codex and Antigravity**: every limit of your plan (5 hours,
   weekly, per model) with its percentage and when it renews.
 - **One bar per plan** in the top bar, with its most used limit. It turns

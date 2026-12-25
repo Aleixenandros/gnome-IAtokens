@@ -5,6 +5,12 @@
 Cuánto has gastado de los límites de tus planes de IA, en la barra superior
 de GNOME.
 
+<p align="center">
+  <img src="screenshots/menu-dark-es.png" width="260" alt="Menú con los límites de cada plan, tema oscuro">
+  <img src="screenshots/menu-light-es.png" width="260" alt="El mismo menú con el tema claro">
+  <img src="screenshots/prefs-es.png" width="300" alt="Ventana de preferencias">
+</p>
+
 - **Claude Code, Codex y Antigravity**: cada límite de tu plan (5 horas,
   semanal, por modelo) con su porcentaje y cuándo se renueva.
 - **Una barra por plan** en la barra superior, con su límite más usado. Se
