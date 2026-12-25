@@ -1,0 +1,78 @@
+/* SPDX-License-Identifier: Apache-2.0
+ *
+ * The bars are painted with the "color" of their style, and their track
+ * with the same colour made translucent, so they follow light and dark
+ * shell themes.
+ */
+
+/* Top bar */
+.ia-tokens-panel {
+  spacing: 5px;
+}
+
+.ia-tokens-panel-label {
+  margin-left: 1px;
+  margin-right: 3px;
+}
+
+.ia-tokens-meter-vertical {
+  width: 5px;
+  height: 16px;
+}
+
+/* Menu */
+.ia-tokens-menu {
+  width: 28em;
+}
+
+.ia-tokens-provider {
+  spacing: 9px;
+}
+
+.ia-tokens-provider-name {
+  font-weight: bold;
+}
+
+.ia-tokens-limit {
+  spacing: 4px;
+}
+
+.ia-tokens-limit-header {
+  spacing: 8px;
+}
+
+.ia-tokens-dim {
+  font-size: 0.9em;
+}
+
+.ia-tokens-meter {
+  height: 10px;
+  color: -st-accent-color;
+}
+
+.ia-tokens-meter.warning,
+.ia-tokens-meter-vertical.warning {
+  color: #d98200;
+}
+
+.ia-tokens-meter.critical,
+.ia-tokens-meter-vertical.critical {
+  color: #e5484d;
+}
+
+.ia-tokens-percentage {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.ia-tokens-footer {
+  spacing: 6px;
+}
+
+.ia-tokens-footer-button {
+  padding: 8px;
+}
+
+.ia-tokens-footer-button StIcon {
+  icon-size: 16px;
+}

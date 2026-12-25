@@ -1,0 +1,259 @@
+# Spanish translations for ia-tokens@aleixenandros.github.com package
+# Traducciones al español para el paquete ia-tokens@aleixenandros.github.com.
+# Copyright (C) 2026 THE ia-tokens@aleixenandros.github.com'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the ia-tokens@aleixenandros.github.com package.
+# aleixenandros, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ia-tokens@aleixenandros.github.com\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 19:45+0100\n"
+"PO-Revision-Date: 2026-12-25 19:42+0100\n"
+"Last-Translator: aleixenandros\n"
+"Language-Team: none\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: prefs.js:49
+msgid "Plans"
+msgstr "Planes"
+
+#: prefs.js:50
+msgid ""
+"The limits are requested from each tool, using the account you are signed in "
+"with. This does not use any tokens."
+msgstr ""
+"Los límites se piden a cada herramienta, con la cuenta con la que has "
+"iniciado sesión. No gasta tokens."
+
+#. Translators: %s is a command, such as "codex".
+#: prefs.js:57
+#, javascript-format
+msgid "Not installed: the “%s” command was not found"
+msgstr "No instalado: no se encuentra la orden «%s»"
+
+#: prefs.js:67
+msgid ""
+"Shows the balance of your account. The key is saved in the GNOME keyring. "
+"Leave it empty to remove it."
+msgstr ""
+"Muestra el saldo de tu cuenta. La clave se guarda en el depósito de claves "
+"de GNOME. Déjala vacía para eliminarla."
+
+#: prefs.js:69
+msgid "API key"
+msgstr "Clave API"
+
+#: prefs.js:88
+msgid "Key saved"
+msgstr "Clave guardada"
+
+#: prefs.js:88
+msgid "Key removed"
+msgstr "Clave eliminada"
+
+#: prefs.js:91
+msgid "DeepSeek does not accept this key, so it was not saved"
+msgstr "DeepSeek no acepta esta clave, así que no se ha guardado"
+
+#: prefs.js:92
+#, javascript-format
+msgid "The key was not saved: %s"
+msgstr "No se ha guardado la clave: %s"
+
+#: prefs.js:99
+msgid "Display"
+msgstr "Aspecto"
+
+#: prefs.js:100
+msgid "Percentages in the top bar"
+msgstr "Porcentajes en la barra superior"
+
+#: prefs.js:101
+msgid "Next to the bar of each plan, which shows its most used limit"
+msgstr "Junto a la barra de cada plan, que muestra su límite más usado"
+
+#: prefs.js:102
+msgid "Pace mark"
+msgstr "Marca de ritmo"
+
+#: prefs.js:103
+msgid ""
+"A line on each bar at how much of the period has passed. If the bar goes "
+"past it, at this rate the limit will run out before it renews"
+msgstr ""
+"Una línea en cada barra que indica cuánto ha pasado del periodo. Si la barra "
+"la supera, a este ritmo el límite se agotará antes de renovarse"
+
+#: prefs.js:104
+msgid "Minutes between updates"
+msgstr "Minutos entre actualizaciones"
+
+#: prefs.js:105
+msgid "Opening the menu also updates the figures"
+msgstr "Al abrir el menú también se actualizan los datos"
+
+#: prefs.js:110
+msgid "Notifications"
+msgstr "Notificaciones"
+
+#: prefs.js:111
+msgid "Notify about the limits"
+msgstr "Avisar sobre los límites"
+
+#: prefs.js:112
+msgid ""
+"When a limit is close, when it is reached and when it is available again"
+msgstr ""
+"Cuando un límite está cerca, cuando se agota y cuando vuelve a estar "
+"disponible"
+
+#: prefs.js:113
+msgid "A limit is close from (%)"
+msgstr "Un límite está cerca a partir del (%)"
+
+#: prefs.js:114
+msgid "Its bar also changes colour"
+msgstr "Su barra también cambia de color"
+
+#: lib/format.js:16
+msgid "Limit"
+msgstr "Límite"
+
+#: lib/format.js:18
+msgid "Weekly"
+msgstr "Semanal"
+
+#: lib/format.js:20
+msgid "Monthly"
+msgstr "Mensual"
+
+#: lib/format.js:23
+#, javascript-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d día"
+msgstr[1] "%d días"
+
+#: lib/format.js:26
+#, javascript-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d hora"
+msgstr[1] "%d horas"
+
+#. Translators: a percentage, such as "43%".
+#: lib/format.js:37
+#, javascript-format
+msgid "%d%%"
+msgstr "%d %%"
+
+#. Translators: hours and minutes left, such as "2 h 10 min".
+#: lib/format.js:62
+#, javascript-format
+msgid "%d h %d min"
+msgstr "%d h %d min"
+
+#. Translators: minutes left, such as "12 min".
+#: lib/format.js:64
+#, javascript-format
+msgid "%d min"
+msgstr "%d min"
+
+#. Translators: %s is the time left, such as "2 h 10 min".
+#: lib/format.js:66
+#, javascript-format
+msgid "renews in %s"
+msgstr "se renueva en %s"
+
+#. Translators: %s is a day and a time, such as "Fri, 11:00".
+#: lib/format.js:71
+#, javascript-format
+msgid "renews %s"
+msgstr "se renueva %s"
+
+#: lib/format.js:91
+msgid "Updated just now"
+msgstr "Actualizado ahora mismo"
+
+#: lib/format.js:93
+#, javascript-format
+msgid "Updated %d minute ago"
+msgid_plural "Updated %d minutes ago"
+msgstr[0] "Actualizado hace %d minuto"
+msgstr[1] "Actualizado hace %d minutos"
+
+#: lib/format.js:94
+#, javascript-format
+msgid "Updated at %s"
+msgstr "Actualizado a las %s"
+
+#. Translators: %s is a program, such as "Claude Code".
+#: lib/format.js:101
+#, javascript-format
+msgid "Sign in to %s with your plan to see its limits"
+msgstr "Inicia sesión en %s con tu plan para ver sus límites"
+
+#: lib/format.js:103
+msgid "The API key is not valid. Change it in the settings"
+msgstr "La clave API no es válida. Cámbiala en los ajustes"
+
+#: lib/format.js:106
+msgid "Could not update. These are the last figures received"
+msgstr "No se ha podido actualizar. Estos son los últimos datos recibidos"
+
+#: lib/format.js:107
+msgid "Could not get the figures. It will be tried again soon"
+msgstr "No se han podido obtener los datos. Se volverá a intentar pronto"
+
+#: lib/indicator.js:100
+msgid "Update now"
+msgstr "Actualizar ahora"
+
+#: lib/indicator.js:102
+msgid "Settings"
+msgstr "Ajustes"
+
+#: lib/indicator.js:162
+msgid ""
+"Install Claude Code, Codex or Antigravity and sign in to see your limits "
+"here. You can also add a DeepSeek key in the settings."
+msgstr ""
+"Instala Claude Code, Codex o Antigravity e inicia sesión para ver aquí tus "
+"límites. También puedes añadir una clave de DeepSeek en los ajustes."
+
+#: lib/indicator.js:167 lib/indicator.js:213
+msgid "Updating…"
+msgstr "Actualizando…"
+
+#. Translators: %s is an amount of money.
+#: lib/indicator.js:204
+#, javascript-format
+msgid "Balance: %s"
+msgstr "Saldo: %s"
+
+#: lib/indicator.js:206
+msgid "There is not enough balance to use the API"
+msgstr "No hay saldo suficiente para usar la API"
+
+#: lib/indicator.js:211
+msgid "This plan has no limits to show"
+msgstr "Este plan no tiene límites que mostrar"
+
+#: lib/notifier.js:45
+msgid "Limit reached"
+msgstr "Límite agotado"
+
+#. Translators: %s is a percentage, such as "83%".
+#: lib/notifier.js:47
+#, javascript-format
+msgid "%s used"
+msgstr "%s usado"
+
+#: lib/notifier.js:50
+msgid "Available again"
+msgstr "Vuelve a estar disponible"

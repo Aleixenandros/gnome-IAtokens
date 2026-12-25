@@ -1,0 +1,12 @@
+{
+  "uuid": "ia-tokens@aleixenandros.github.com",
+  "name": "IA Tokens",
+  "description": "See how much of your AI plan limits you have used, from the top bar: Claude Code, Codex and Antigravity, with the time each limit renews, plus your DeepSeek balance. The figures come from the command line tools you already have signed in, so the extension never reads their credentials.",
+  "shell-version": [
+    "51"
+  ],
+  "url": "https://github.com/Aleixenandros/gnome-IAtokens",
+  "settings-schema": "org.gnome.shell.extensions.ia-tokens",
+  "gettext-domain": "ia-tokens",
+  "version-name": "2.0"
+}

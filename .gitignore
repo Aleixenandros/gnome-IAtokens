@@ -1,0 +1,4 @@
+build/
+schemas/gschemas.compiled
+*.mo
+.claude/

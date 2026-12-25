@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="ia-tokens">
+  <schema id="org.gnome.shell.extensions.ia-tokens"
+          path="/org/gnome/shell/extensions/ia-tokens/">
+
+    <key name="show-claude" type="b">
+      <default>true</default>
+      <summary>Show the Claude Code limits</summary>
+    </key>
+    <key name="show-codex" type="b">
+      <default>true</default>
+      <summary>Show the Codex limits</summary>
+    </key>
+    <key name="show-antigravity" type="b">
+      <default>true</default>
+      <summary>Show the Antigravity limits</summary>
+    </key>
+    <key name="show-percentage" type="b">
+      <default>false</default>
+      <summary>Show the percentage next to each bar in the top bar</summary>
+    </key>
+    <key name="show-pace" type="b">
+      <default>true</default>
+      <summary>Mark on each bar how much of the period has passed</summary>
+    </key>
+    <key name="refresh-interval" type="i">
+      <range min="5" max="240"/>
+      <default>10</default>
+      <summary>Minutes between updates</summary>
+    </key>
+    <key name="enable-notifications" type="b">
+      <default>true</default>
+      <summary>Notify when a limit is close, is reached and is available again</summary>
+    </key>
+    <key name="notify-threshold" type="i">
+      <range min="50" max="99"/>
+      <default>80</default>
+      <summary>Percentage from which a limit is considered close</summary>
+    </key>
+    <key name="notified-limits" type="s">
+      <default>'{}'</default>
+      <summary>Limits already notified (JSON)</summary>
+      <description>Kept between sessions so that locking the screen does not repeat a notification.</description>
+    </key>
+    <key name="deepseek-key-serial" type="x">
+      <default>0</default>
+      <summary>When the DeepSeek API key was saved, 0 if there is none</summary>
+      <description>The key itself is in the GNOME keyring. This tells the extension that it exists and when it changes.</description>
+    </key>
+    <key name="deepseek-api-key" type="s">
+      <default>''</default>
+      <summary>Deprecated: DeepSeek API key saved by version 1</summary>
+      <description>Moved to the GNOME keyring, and removed from here, the first time version 2 starts.</description>
+    </key>
+  </schema>
+</schemalist>

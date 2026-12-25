@@ -1,0 +1,249 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the ia-tokens@aleixenandros.github.com package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ia-tokens@aleixenandros.github.com\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 19:45+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: prefs.js:49
+msgid "Plans"
+msgstr ""
+
+#: prefs.js:50
+msgid ""
+"The limits are requested from each tool, using the account you are signed in "
+"with. This does not use any tokens."
+msgstr ""
+
+#. Translators: %s is a command, such as "codex".
+#: prefs.js:57
+#, javascript-format
+msgid "Not installed: the “%s” command was not found"
+msgstr ""
+
+#: prefs.js:67
+msgid ""
+"Shows the balance of your account. The key is saved in the GNOME keyring. "
+"Leave it empty to remove it."
+msgstr ""
+
+#: prefs.js:69
+msgid "API key"
+msgstr ""
+
+#: prefs.js:88
+msgid "Key saved"
+msgstr ""
+
+#: prefs.js:88
+msgid "Key removed"
+msgstr ""
+
+#: prefs.js:91
+msgid "DeepSeek does not accept this key, so it was not saved"
+msgstr ""
+
+#: prefs.js:92
+#, javascript-format
+msgid "The key was not saved: %s"
+msgstr ""
+
+#: prefs.js:99
+msgid "Display"
+msgstr ""
+
+#: prefs.js:100
+msgid "Percentages in the top bar"
+msgstr ""
+
+#: prefs.js:101
+msgid "Next to the bar of each plan, which shows its most used limit"
+msgstr ""
+
+#: prefs.js:102
+msgid "Pace mark"
+msgstr ""
+
+#: prefs.js:103
+msgid ""
+"A line on each bar at how much of the period has passed. If the bar goes "
+"past it, at this rate the limit will run out before it renews"
+msgstr ""
+
+#: prefs.js:104
+msgid "Minutes between updates"
+msgstr ""
+
+#: prefs.js:105
+msgid "Opening the menu also updates the figures"
+msgstr ""
+
+#: prefs.js:110
+msgid "Notifications"
+msgstr ""
+
+#: prefs.js:111
+msgid "Notify about the limits"
+msgstr ""
+
+#: prefs.js:112
+msgid ""
+"When a limit is close, when it is reached and when it is available again"
+msgstr ""
+
+#: prefs.js:113
+msgid "A limit is close from (%)"
+msgstr ""
+
+#: prefs.js:114
+msgid "Its bar also changes colour"
+msgstr ""
+
+#: lib/format.js:16
+msgid "Limit"
+msgstr ""
+
+#: lib/format.js:18
+msgid "Weekly"
+msgstr ""
+
+#: lib/format.js:20
+msgid "Monthly"
+msgstr ""
+
+#: lib/format.js:23
+#, javascript-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/format.js:26
+#, javascript-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Translators: a percentage, such as "43%".
+#: lib/format.js:37
+#, javascript-format
+msgid "%d%%"
+msgstr ""
+
+#. Translators: hours and minutes left, such as "2 h 10 min".
+#: lib/format.js:62
+#, javascript-format
+msgid "%d h %d min"
+msgstr ""
+
+#. Translators: minutes left, such as "12 min".
+#: lib/format.js:64
+#, javascript-format
+msgid "%d min"
+msgstr ""
+
+#. Translators: %s is the time left, such as "2 h 10 min".
+#: lib/format.js:66
+#, javascript-format
+msgid "renews in %s"
+msgstr ""
+
+#. Translators: %s is a day and a time, such as "Fri, 11:00".
+#: lib/format.js:71
+#, javascript-format
+msgid "renews %s"
+msgstr ""
+
+#: lib/format.js:91
+msgid "Updated just now"
+msgstr ""
+
+#: lib/format.js:93
+#, javascript-format
+msgid "Updated %d minute ago"
+msgid_plural "Updated %d minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/format.js:94
+#, javascript-format
+msgid "Updated at %s"
+msgstr ""
+
+#. Translators: %s is a program, such as "Claude Code".
+#: lib/format.js:101
+#, javascript-format
+msgid "Sign in to %s with your plan to see its limits"
+msgstr ""
+
+#: lib/format.js:103
+msgid "The API key is not valid. Change it in the settings"
+msgstr ""
+
+#: lib/format.js:106
+msgid "Could not update. These are the last figures received"
+msgstr ""
+
+#: lib/format.js:107
+msgid "Could not get the figures. It will be tried again soon"
+msgstr ""
+
+#: lib/indicator.js:100
+msgid "Update now"
+msgstr ""
+
+#: lib/indicator.js:102
+msgid "Settings"
+msgstr ""
+
+#: lib/indicator.js:162
+msgid ""
+"Install Claude Code, Codex or Antigravity and sign in to see your limits "
+"here. You can also add a DeepSeek key in the settings."
+msgstr ""
+
+#: lib/indicator.js:167 lib/indicator.js:213
+msgid "Updating…"
+msgstr ""
+
+#. Translators: %s is an amount of money.
+#: lib/indicator.js:204
+#, javascript-format
+msgid "Balance: %s"
+msgstr ""
+
+#: lib/indicator.js:206
+msgid "There is not enough balance to use the API"
+msgstr ""
+
+#: lib/indicator.js:211
+msgid "This plan has no limits to show"
+msgstr ""
+
+#: lib/notifier.js:45
+msgid "Limit reached"
+msgstr ""
+
+#. Translators: %s is a percentage, such as "83%".
+#: lib/notifier.js:47
+#, javascript-format
+msgid "%s used"
+msgstr ""
+
+#: lib/notifier.js:50
+msgid "Available again"
+msgstr ""
