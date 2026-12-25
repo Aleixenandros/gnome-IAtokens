@@ -8,5 +8,5 @@
   "url": "https://github.com/Aleixenandros/gnome-IAtokens",
   "settings-schema": "org.gnome.shell.extensions.ia-tokens",
   "gettext-domain": "ia-tokens",
-  "version-name": "2.0"
+  "version-name": "2.1"
 }
