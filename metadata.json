@@ -1,7 +1,7 @@
 {
   "uuid": "ia-tokens@aleixenandros.github.com",
   "name": "IA Tokens",
-  "description": "See how much of your AI plan limits you have used, from the top bar: Claude Code, Codex and Antigravity, with the time each limit renews, plus your DeepSeek balance. The figures come from the command line tools you already have signed in, so the extension never reads their credentials.",
+  "description": "See how much of your AI plan limits you have used, from the top bar: Claude Code, Codex and Antigravity, with the time each limit renews.\n\nIt runs the command line tools you already have installed and signed in to (claude, codex, agy) and asks them for the figures, so it does not read their credentials or use any tokens. At least one of them is needed.\n\nIt can also show your DeepSeek balance. If you add an API key, it is saved in the GNOME keyring and only sent to api.deepseek.com.\n\nNot affiliated with Anthropic, OpenAI, Google or DeepSeek.",
   "shell-version": [
     "51"
   ],
